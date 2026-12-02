@@ -2,7 +2,7 @@
   {
   "visibility": "VISIBLE",
  "upgrade_skin_enabled": true,
-  "upgrade_skin_disabled_versions": ["1.4"],
+  "upgrade_skin_disabled_versions": [],
   "min_version": "1.9",
   "app_name": "GS TOOLS",
   "dialog_title": "application under maintenance, move to ML tools Pro, click update",
