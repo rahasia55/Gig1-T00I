@@ -1,7 +1,7 @@
 [
   {
-  "visibility": "VISIBLE",
-    "upgrade_skin_enabled": false,
+  "visibility": "INVISIBLE",
+    "upgrade_skin_enabled": true,
   "min_version": "1.5",
   "app_name": "ML Skin Hub",
   "dialog_title": "App under maintenance. Meanwhile, please use Zoro Tools. Click update",
