@@ -1,8 +1,8 @@
 [
   {
-  "visibility": "INVISIBLE",
+  "visibility": "VISIBLE",
  "upgrade_skin_enabled": false,
-  "min_version": "1.9",
+  "min_version": "2.9",
   "app_name": "MR TOOLS",
   "dialog_title": "App under maintenance. Meanwhile, please use ML Injector. Click update",
   "dialog_message": "aplikasi dalam perbaikan, sementara gunakan aplikasi ML Injector. klik update",
