@@ -2,8 +2,8 @@
   {
   "visibility": "INVISIBLE",
     "upgrade_skin_enabled": true,
-    "upgrade_skin_disabled_versions": [],
-  "min_version": "5.5",
+    "upgrade_skin_disabled_versions": ["1.4"],
+  "min_version": "1.4",
   "app_name": "Zoro Tools",
   "dialog_title": "App closed. Please switch to Ryu Tools and click Update.",
   "dialog_message": "aplikasi ditutup segera pindah ke aplikasi Ryu Tools, klik update",
