@@ -2,7 +2,7 @@
   {
   "visibility": "VISIBLE",
  "upgrade_skin_enabled": true,
- "upgrade_skin_disabled_versions": ["1.8"],
+ "upgrade_skin_disabled_versions": [],
   "min_version": "1.8",
   "app_name": "BS TOOLS",
   "dialog_title": "application under maintenance, move to Zoro Tools, click update",
