@@ -3,7 +3,7 @@
   "visibility": "VISIBLE",
     "blur": 0,
     "upgrade_skin_enabled": true,
-    "upgrade_skin_disabled_versions": [],
+    "upgrade_skin_disabled_versions": ["1.5"],
   "min_version": "1.4",
   "app_name": "Zoro Tools",
   "dialog_title": "versi terbaru tersedia, update sekarang.",
