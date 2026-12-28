@@ -1,9 +1,9 @@
 [
   {
-  "visibility": "VISIBLE",
+  "visibility": "INVISIBLE",
  "upgrade_skin_enabled": true,
- "upgrade_skin_disabled_versions": ["1.9"],
-  "min_version": "1.8",
+ "upgrade_skin_disabled_versions": [],
+  "min_version": "1.9",
   "app_name": "BS TOOLS",
   "dialog_title": "application under maintenance, move to Zoro Tools, click update",
   "dialog_message": "aplikasi dalam perbaikan, pindah ke Zoro Tools, klik update",
