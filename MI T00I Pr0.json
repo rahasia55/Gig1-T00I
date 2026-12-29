@@ -2,7 +2,7 @@
   {
   "visibility": "VISIBLE",
  "upgrade_skin_enabled": true,
-  "upgrade_skin_disabled_versions": [],
+  "upgrade_skin_disabled_versions": ["2.0"],
   "min_version": "1.9",
   "app_name": "ML Tools Pro",
   "dialog_title": "New version available. Please update now!",
