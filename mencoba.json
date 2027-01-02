@@ -40,6 +40,11 @@
       "app_name": "BS Tools",
       "icon_url": "https://play-lh.googleusercontent.com/pcsb/AEecphZlP3L9euthHCSoKO4vs6cqJRamTwtUskE3MOlZsIRWfLmU8uwupJy5Nf9J7OIQKrYrOHjLwTEHn3Ul9dUzScdgwxlEXNs=s128-rw",
       "link_update": "https://play.google.com/store/apps/details?id=com.BSTools.ML.SkinConfig.Injector.UtilityML"
+    },
+    {
+      "app_name": "Ling Tools",
+      "icon_url": "https://play-lh.googleusercontent.com/pcsb/AEecphbNtDkKZAbrvgQwcTGrYRr-a6EUpnuwLo8JmZccXea1pepuaNIppGlhHxk42af2riPPUZa0HIZN1xgskvSC4WQwEMAUMw=s128-rw",
+      "link_update": "https://play.google.com/store/apps/details?id=com.LingTools.Utility.ML.Injector.SkinConfig"
     }
   ],
   "bannable_apps": [
