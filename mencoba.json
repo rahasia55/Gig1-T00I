@@ -45,6 +45,11 @@
       "app_name": "Ling Tools",
       "icon_url": "https://play-lh.googleusercontent.com/pcsb/AEecphbNtDkKZAbrvgQwcTGrYRr-a6EUpnuwLo8JmZccXea1pepuaNIppGlhHxk42af2riPPUZa0HIZN1xgskvSC4WQwEMAUMw=s128-rw",
       "link_update": "https://play.google.com/store/apps/details?id=com.LingTools.Utility.ML.Injector.SkinConfig"
+    },
+    {
+      "app_name": "ML Config",
+      "icon_url": "https://play-lh.googleusercontent.com/pcsb/AEecphYH16N4c-v2SGj1sGVvf6Xz3EhRf8aQCnUolEvLBxnyMdN2sWzT6z-k3vZsUiIXobBdDqaXnQElpnzEntaoVuzQzJ86z5I=s128-rw",
+      "link_update": "https://play.google.com/store/apps/details?id=com.MLConfig.Skin.MLInjector.Utility"
     }
   ],
   "bannable_apps": [
